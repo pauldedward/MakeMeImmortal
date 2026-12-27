@@ -2,7 +2,7 @@
 
 [Play the original game](https://makemeimmortalversion1.netlify.app/) · Best on desktop
 
-I built MakeMeImmortal as a playground for [p5.js](https://p5js.org/) and creative coding. The idea was simple. A clock is counting down my remaining time, and you can buy me a little more by playing.
+I built MakeMeImmortal as a playground for [p5.js](https://p5js.org/) and creative coding, back before generative AI tools became a regular part of programming. The idea was simple. A clock is counting down my remaining time, and you can buy me a little more by playing.
 
 ## How to play
 
