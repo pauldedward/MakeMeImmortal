@@ -1,11 +1,15 @@
 # MakeMeImmortal
 
-2D game using p5 library
+[Play the original game](https://makemeimmortalversion1.netlify.app/) · Best on desktop
 
-View version_1  [Here](https://makemeimmortalversion1.netlify.app)
+I built MakeMeImmortal as a playground for [p5.js](https://p5js.org/) and creative coding. The idea was simple. A clock is counting down my remaining time, and you can buy me a little more by playing.
 
-View version_2 with backend support [Here](https://makemeimmortal.herokuapp.com/)
+## How to play
 
-Backend developer : [Richard Lenin](https://github.com/d-r-lenin)
+Aim with the mouse and double-click or press **Space** to shoot. Keep an eye on the countdown as you play. You can take as many shots as you like.
 
-Best view in Desktops
+## Why 2069?
+
+It started as an inside joke. I’d picked 2069 as the year I’d supposedly kick the bucket. Turning that date into a countdown gave the game its name and the player a job. Keep pushing the date back and, in theory, you could make me immortal.
+
+The link above opens the first version. In the second version, [Richard Lenin](https://github.com/d-r-lenin) built the backend that saved the countdown, so the extra time players earned could outlast a single session.
